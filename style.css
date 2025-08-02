@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+.container {
+  display: flex;
+  max-width: 1200px;
+  margin: 30px auto;
+  background: white;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.sidebar {
+  background-color: #007BFF;
+  color: white;
+  width: 30%;
+  padding: 30px 20px;
+}
+
+.sidebar h2 {
+  font-size: 1.8em;
+  margin-bottom: 5px;
+}
+
+.sidebar p {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+}
+
+.contact-info {
+  list-style: none;
+  line-height: 1.8;
+  font-size: 1em;
+}
+
+.main-content {
+  width: 70%;
+  padding: 30px;
+  background-color: #fff;
+}
+
+.card {
+  background: #fefefe;
+  padding: 20px 25px;
+  margin-bottom: 20px;
+  border-left: 4px solid #007BFF;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  background-color: #f0f4ff;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: #007BFF;
+}
+
+.card ul {
+  list-style: square inside;
+  padding-left: 10px;
+}
+
+.card ul li {
+  margin: 8px 0;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar,
+  .main-content {
+    width: 100%;
+  }
+
+  .sidebar {
+    text-align: center;
+  }
+}
+
+.profile-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.profile-img img {
+  width: 200px;             /* Set fixed width */
+  height: 200px;            /* Set fixed height */
+  object-fit: cover;        /* Ensure the image fills the circle without distortion */
+  border-radius: 50%;       /* Makes the image circular */
+  border: 4px solid white;  /* Optional border */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Optional shadow */
+}
